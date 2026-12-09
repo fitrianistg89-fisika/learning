@@ -1,0 +1,6 @@
+{
+  "name": "LabMaya Dinamika 3D — Fisika Kelas 11",
+  "description": "Laboratorium maya fisika interaktif 3D untuk pembelajaran Dinamika Gerak Kelas 11 SMA sesuai Capaian Pembelajaran Kurikulum Merdeka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
